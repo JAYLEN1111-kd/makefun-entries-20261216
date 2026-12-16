@@ -1,12 +1,17 @@
 import os
 
-TEXT = """1. Stop simmering; ladle out 2 cups of salty broth and set aside. (1 minute)
-2. Add 3 cups hot unsalted water or unsalted stock; stir and taste. (2 minutes)
-3. Add 1 peeled potato in chunks and 1 sliced carrot; simmer gently 12 minutes, then remove the potato if the soup tastes balanced.
-4. Stir in 1 teaspoon lemon juice, 1 teaspoon sugar or honey, and 2 tablespoons cream or coconut milk for 1 minute.
-5. If still salty, add 1 more cup water; only stir reserved broth back if you overshoot.
-6. Serve hot with parsley.
-It works because dilution lowers the salt concentration, while acid, sweetness, and fat rebalance flavor perception without masking the vegetables."""
+TEXT = """Inspired-by Bleu de Chanel — kitchen perfumery (not the original formula)
+
+Only the published notes: lemon, grapefruit, mint, ginger, cedar, sandalwood, incense. Makes ~60 g at ~10% strength.
+
+Weigh into a glass bottle:
+Perfumer's alcohol 54.0 g; lemon oil 1.2 g; grapefruit oil 1.0 g; mint oil 0.3 g; ginger oil 0.5 g; cedarwood oil 1.5 g; sandalwood oil 1.0 g; frankincense (incense) oil 0.5 g.
+
+1. Add oils first, then alcohol; cap and shake 30 seconds.
+2. Cure 14 days in a cool, dark cupboard; shake daily the first week.
+3. If cloudy, chill overnight, strain through a coffee filter into a spray bottle, and label it.
+
+Safety: patch-test on inner wrist, wait 24 hours; stop if irritation occurs. Keep from eyes, broken skin, children, pets, and flame; citrus oils can raise sun sensitivity."""
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
