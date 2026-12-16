@@ -1,25 +1,12 @@
 import os
 
-TEXT = """One formula to list every unpaid invoice for one customer:
-
-=IFERROR(TEXTJOIN(", ", TRUE, FILTER(B2:B9, (A2:A9="Acme")*(C2:C9="Unpaid"))), "None unpaid")
-
-Example (A=Customer, B=Invoice, C=Status):
-Acme | INV-101 | Unpaid
-Acme | INV-102 | Paid
-Beta | INV-201 | Unpaid
-Acme | INV-103 | Unpaid
-Result: INV-101, INV-103
-
-How it works: FILTER keeps rows matching both conditions (* means AND); TEXTJOIN stitches them with commas, TRUE skips blanks, and IFERROR shows "None unpaid" instead of an error when nothing matches.
-
-Use it when: you need a one-cell summary for a reminder email or dashboard, no sorting or helper columns. Swap "Acme" for $E$1 to reuse it for any customer.
-
-Watch out for:
-- #CALC! means nothing matched (hence IFERROR).
-- FILTER needs Google Sheets or Microsoft 365; older Excel shows #NAME?.
-- Trailing spaces break matches: "Acme " is not "Acme" — clean imports with TRIM.
-- Keep all three ranges the same height, or FILTER complains."""
+TEXT = """1. Stop simmering; ladle out 2 cups of salty broth and set aside. (1 minute)
+2. Add 3 cups hot unsalted water or unsalted stock; stir and taste. (2 minutes)
+3. Add 1 peeled potato in chunks and 1 sliced carrot; simmer gently 12 minutes, then remove the potato if the soup tastes balanced.
+4. Stir in 1 teaspoon lemon juice, 1 teaspoon sugar or honey, and 2 tablespoons cream or coconut milk for 1 minute.
+5. If still salty, add 1 more cup water; only stir reserved broth back if you overshoot.
+6. Serve hot with parsley.
+It works because dilution lowers the salt concentration, while acid, sweetness, and fat rebalance flavor perception without masking the vegetables."""
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
